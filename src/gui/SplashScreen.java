@@ -6,7 +6,7 @@ import javax.swing.Timer;
 
 
 public class SplashScreen extends javax.swing.JFrame {
- private Timer timer;
+ private Timer timer; 
     private int count = 0;
     private final String[] loadingTexts = {
         "Loading patient modules...",
